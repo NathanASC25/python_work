@@ -1,0 +1,38 @@
+Goal: Learn to write a full I/O app with conditional flows.
+
+Assignment: In traditional art, color theory helps us understand the relationships between colors. One common concept is complementary colors. Two colors are complementary if, when mixed together, they create a neutral color (white, gray, or black).
+
+In this assignment, we’ll work with the following pairs of complementary colors:
+
+red and green;
+yellow and purple;
+blue and orange.
+Your program should perform the following tasks:
+
+Prompt the user: Ask the user to enter the names of two colors, one at a time. Use the following prompts:
+Enter the first color:
+Enter the second color:
+2.Validate Input: Accept only these six colors: red, green, yellow, purple, blue, and orange. If the user enters any color that is not in this list, print:
+
+You did not enter one of red, orange, yellow, green, blue or purple
+End the program if invalid input is detected.
+
+3.Check for complementary colors: If both colors are valid, determine if they form a complementary pair based on the pairs listed above. If they are complementary, print:
+
+The two colors are complementary
+If they are not complementary, print:
+
+The two colors are not complementary
+Below are three sample runs showing different examples of user input and their results.
+
+Sample Run (User input put between <>)
+
+Enter the first color: <red>
+ Enter the second color: <green> 
+The two colors are complementary
+Enter the first color: <red>
+Enter the second color: <blue>
+The two colors are not complementary
+Enter the first color: <magenta>
+Enter the second color: <blue>
+You did not enter one of red, orange, yellow, green, blue or purple

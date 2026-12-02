@@ -1,0 +1,26 @@
+Goal: Learn how to gather input, process it, and display the results to the user.
+
+Assignment: A recipe for one loaf of bread requires the following ingredients:
+
+1.5 cups of warm water
+1 tablespoon of yeast
+4.5 cups of all-purpose flour
+2 tablespoons of oil
+Write a program that calculates the amount of each ingredient needed to make multiple loaves of bread. Here are the steps your program should take:
+
+Prompt the User for Input: The program should begin by prompting the user for the number of loaves of bread they want to make. Use this prompt exactly:
+How many loaves do you want to make? 
+Calculate Ingredients: Based on the number of loaves entered by the user, calculate the total amount needed for each ingredient.
+  Hint: Use the recipe given above for one loaf as the base, and multiply each ingredient by the number of loaves the user specified. 
+
+Display Results: After calculating the quantities, display the total amounts for each ingredient in the following format:
+
+You need x cups of warm water, y tablespoons of yeast, z cups of all-purpose flour, and w tablespoons of oil.
+Replace x, y, z, and w with the actual amounts, rounded to one decimal place.
+
+The following sample run shows an example where the user enters 3 as the number of loaves.
+
+Sample Run
+
+How many loaves do you want to make? 3
+You need 4.5 cups of warm water, 3.0 tablespoons of yeast, 13.5 cups of all-purpose flour, and 6.0 tablespoons of oil.

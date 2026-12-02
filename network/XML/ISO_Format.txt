@@ -1,0 +1,7 @@
+ISO 8601 Date/Time Format
+
+2002-05-30T09:30:10Z
+ ^              ^  ^
+ |              |  |
+Year-month-day     Timezone - typically specified in UTC/GMT rather than local
+               Time of day

@@ -1,0 +1,23 @@
+Goal: Learn to write a full I/O app with conditional flows.
+
+Assignment: Write a program that prompts the user to enter a positive number. Display the prompt "Enter a positive integer: " :
+
+If the number entered is less than or equal to 0, print the message "You can only input positive integers." 
+Otherwise, if the number is divisible by 2, 3, and 5 with no remainder, print the message "The number is magic!" 
+Otherwise, print the message "The number is not magic."
+The following sample runs show the program's expected output with three different input values. In the first, the user enters 30. In the second, the user enters 10. In the third, the user enters -1.
+
+(Note that the brackets <> are not part of the input. They are used to make it easier to see what the user has entered.)
+
+Sample Run with User Input Shown in <>
+
+Enter a positive integer: <30>
+The number is magic!
+Sample Run with User Input Shown in <>
+
+Enter a positive integer: <10>
+The number is not magic.
+Sample Run with User Input Shown in <>
+
+Enter a positive integer: <-1>
+You can only input positive integers.

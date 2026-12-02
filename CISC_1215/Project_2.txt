@@ -1,0 +1,27 @@
+Goal: Learn how to gather input, process it, and display the results to the user.
+
+Assignment: The local zoo has a new polar bear exhibit, and you've been asked to write a program to calculate the amount of food, in kilograms, that each polar bear consumes in an average month. Your program will prompt the user to enter the following data:
+
+The number of polar bears at the zoo
+The daily food ration per polar bear
+Use the int() function to convert the number of polar bears to an int, and use the float() function to convert the daily food ration to a float.
+
+After getting this input, use the following formula to calculate the result:
+
+total food = number of bears × daily ration × 30
+The result should be printed, rounded to one decimal place, with comma separators.
+
+Input Prompts: Use the following prompts when reading input:
+
+Enter the number of polar bears: 
+Enter the daily food ration per bear: 
+Displaying the Result: Display the result in the following format:
+
+The food consumed is <amount> kg.
+Where <amount> is the result of your calculation, rounded to one decimal place, with comma separators. The following sample run shows an example where the user enters 10 for the number of polar bears, and 40 for the daily food ration:
+
+Sample Run:
+
+Enter the number of polar bears: 10
+Enter the daily food ration per bear: 40
+The food consumed is 12,000.0 kg.
